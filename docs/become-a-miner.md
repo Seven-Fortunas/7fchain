@@ -6,7 +6,7 @@
 
 **Already mining?** To install a new release over your existing node, follow [Update your miner](update-your-miner.md).
 
-**You'll need Linux:** Ubuntu 22.04, Debian 12 or newer, on x86_64 or ARM. The current release is built for Linux; Macs are covered in [7fchain on macOS](macos.md). On Windows, use Ubuntu via **Windows Subsystem for Linux (WSL)** ([install guide](install-wsl.md)).
+**You'll need Linux:** Ubuntu 22.04, Debian 12 or newer, on x86_64 or ARM. The current release is built for Linux, so Mac users mine on Linux for now (see [7fchain on macOS](macos.md)). On Windows, use Ubuntu via **Windows Subsystem for Linux (WSL)** ([install guide](install-wsl.md)), or try [7F Miner](https://github.com/Seven-Fortunas/7f-miner-testers), our Windows app (in testing); it needs the same invitation.
 
 > **Testnet vs. mainnet.** On testnet it's fine to run everything on your normal machine — nothing of value is at stake, so it's the place to practice. **For mainnet you'll want your keys on an air-gapped machine** — see [Securing your keys for mainnet](securing-your-keys.md).
 
