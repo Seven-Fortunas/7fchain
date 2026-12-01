@@ -20,7 +20,7 @@ We build in the ethos of Satoshi: sound money, public verifiability, and a netwo
 
 The miners are the electorate of 7fchain. Block production, not capital, is the franchise.
 
-The network seats up to **70,000 active miner certificates** at any one time — citizens of the chain. Over a roughly two-year horizon, toward block 140,000, the rotation rules are designed so that block production spreads across a vast number of distinct miners rather than concentrating in a handful. The chain guarantees no one a block; it guarantees everyone a fair shot at one. When the active roster is full, the chain does not close its doors: every certificate retires once it reaches its lifetime cap, so seats keep opening and new participants keep being admitted.
+Every miner holding a certificate is a citizen of the chain. The rotation rules are designed so that block production spreads across a vast number of distinct miners rather than concentrating in a handful. The chain guarantees no one a block; it guarantees everyone a fair shot at one. And the chain does not close its doors: every certificate retires once it reaches its lifetime cap, so new participants keep being admitted.
 
 Three rules keep the franchise broad and equal:
 
@@ -34,7 +34,7 @@ No miner is greater than any other miner. This is the egalitarian heart of the c
 
 7fchain is a **voluntarily entered ecosystem**. No one is conscripted, and no one is excluded who is willing to play by the rules.
 
-Admission is by certificate, issued through a worldwide network of regional partners so that participation is **distributed geographically around the world** and no single nation or region holds the chain. The certificate is the ticket of entry and the badge of citizenship; it is open, inexpensive, and renewable. Its small cost is not a toll on the poor but a wall against the Sybil — an attacker must pay in proportion to the harm he intends.
+Admission is by certificate, issued by miner registrars under a published 7F Foundation policy, and each registrar's issuance is capped so that no single issuer holds the chain. The certificate is the ticket of entry and the badge of citizenship; it is open, inexpensive, and renewable. Its small cost is not a toll on the poor but a wall against the Sybil — an attacker must pay in proportion to the harm he intends.
 
 Those who keep the rules keep their place. Those who attack the network, violate the cooldown, or act in bad faith may have their certificates revoked under a published, auditable policy. The door is open to all who enter in good faith; it closes only behind those who break the compact.
 

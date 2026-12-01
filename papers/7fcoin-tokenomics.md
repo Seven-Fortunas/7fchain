@@ -21,10 +21,10 @@ Bitcoin proved that decentralized money works. Ethereum proved that programmable
 The mining set is further bounded by policy levers in the certificates the CA issues:
 
 - **Per-cert block-production cap.** Every miner certificate carries a lifetime cap on the number of blocks it can ever produce. Once a certificate reaches its cap it is *spent*, and any further block under it is rejected at consensus. This bounds the total supply any single certificate can ever earn.
-- **Bounded active mining set.** The CA targets a large but finite population of simultaneously-active miner certificates — on the order of the 70,000-miner goal that gives the chain its name. Because every certificate has a lifetime block cap, certificates retire as they are spent, so the network stays open to newcomers even when the set is full.
-- **Partner-led distribution.** Miner certificates are distributed through a network of regional partners (up to ~700) rather than sold directly. Allocations are sized so that, as the partner roster grows, the network approaches its active-mining target gradually and across many regions. Allocation is increasingly measured in *block allowance* rather than raw certificate count.
+- **Retiring certificates.** Because every certificate has a lifetime block cap, certificates retire as they are spent, so the network stays open to newcomers.
+- **Registrar-led distribution.** Miner certificates are issued by miner registrars under a published 7F Foundation policy rather than sold directly, and each registrar's issuance is capped. Allocation is increasingly measured in *block allowance* rather than raw certificate count.
 
-Seven Fortunas operates Layer 2 chains for its customers and enables others to run their own Layer 2 chains on the 7F L2 Lattice. Layer 2 operators are also node runners, contributing hash power to Layer 1 security while operating their own chains. Partners frequently overlap with L2 operators, L2 validators, and L2 cashiers — the same regional entity that distributes miner certs in its territory typically anchors the L2 economy there too. Transparent dashboards publish blocks-per-region and blocks-per-partner so the egalitarian distribution goal is auditable against actual realized supply.
+Seven Fortunas operates Layer 2 chains for its customers and enables others to run their own Layer 2 chains on the 7F L2 Lattice. Layer 2 operators are also node runners, contributing hash power to Layer 1 security while operating their own chains. A miner registrar can also be an L2 operator, validator or cashier. The network explorer publishes blocks per payout address, so the egalitarian distribution goal is auditable against actual realized supply.
 
 ---
 
