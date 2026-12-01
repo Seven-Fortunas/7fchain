@@ -109,7 +109,7 @@ Certificates found violating the published policy are revoked. Revocation remove
 
 Each miner-purpose certificate carries a `blocks_allowed` integer, set by the issuing CA at signing time and committed under the CA's ML-DSA-65 signature. The value is a **lifetime cap**: the certificate may produce at most `blocks_allowed` blocks across its entire validity window. Every validator maintains a per-cert `blocks_signed` counter against the active chain; once `blocks_signed` reaches `blocks_allowed`, the certificate is *spent* and any further block proposed under it is rejected at consensus. The counter decrements during reorgs so the verdict remains a deterministic function of the canonical chain.
 
-At launch the default is 10 blocks per certificate, with a protocol ceiling of 50 that validators enforce whichever CA signed. The cap is deliberately small, so that earning more rewards means running more certificates, not extracting more from a single one. The default is a CA policy lever that may step down over time as the active mining set grows; existing certificates retain whatever value was stamped at their issuance. Each miner registrar may issue at most 200 certificates, so no single issuer can outweigh the rest of the network.
+Each certificate carries the number of blocks it may mine, stamped at issuance, under a protocol ceiling of 50 that validators enforce whichever CA signed. Testnet certificates are issued at 50; on mainnet the count per certificate follows the 7F Foundation's issuance guidelines. The cap is deliberately small, so that earning more rewards means running more certificates, not extracting more from a single one. Existing certificates retain whatever value was stamped at their issuance. Each miner registrar may issue at most 200 certificates, so no single issuer can outweigh the rest of the network.
 
 ### Who Gets a Certificate
 
@@ -167,7 +167,7 @@ The same binary can serve testnet or mainnet by providing different signed genes
 
 ## 12. Status
 
-Testnet is live. It launched in 2026 on the nine-Root federation and runs mainnet protocol values. Mainnet launches when the network reaches 70 distinct miners, with December 2026 as the goal: the condition comes first, the date second. The node source is shared with beta operators now and is open-sourced, with an external audit, before mainnet.
+Testnet is live. It launched in 2026 on the nine-Root federation and runs mainnet protocol values. Mainnet launches when the network reaches 70 distinct miners, with December 2026 as the goal: the condition comes first, the date second. The node source is shared with beta operators now. Seven Fortunas intends to open-source everything except critical IP; that boundary is still being defined. An external audit comes before mainnet.
 
 ## 13. Conclusion
 

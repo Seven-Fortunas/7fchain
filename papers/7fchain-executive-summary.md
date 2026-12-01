@@ -16,11 +16,11 @@ Seven Fortunas operates the Post-Quantum Certificate Authority (PQCA) that gates
 
 ## What Makes 7fchain Different
 
-**Post-quantum from the first block.** Every signature — certificates, transactions, coinbase rewards — is ML-DSA-65 (aligned with NIST FIPS 204). One algorithm, nothing to migrate later. This isn't a retrofit: the chain was designed around post-quantum signatures, and the larger keys and address formats they require, from the start.
+**Post-quantum from the first block.** Every signature — certificates, transactions, coinbase rewards — is ML-DSA-65 (NIST FIPS 204). One algorithm, nothing to migrate later. This isn't a retrofit: the chain was designed around post-quantum signatures, and the larger keys and address formats they require, from the start.
 
-**Certificate-gated network.** Every node runner holds a post-quantum certificate, issued through a regional partner — a worldwide partner network that keeps participation geographically distributed, so no single nation or region holds the chain. The certificate is the entry ticket: without one, a node can't peer or produce blocks — which makes Sybil attacks costly and lets proven bad actors be revoked.
+**Certificate-gated network.** Every node runner holds a post-quantum certificate, issued by a miner registrar under a published 7F Foundation policy; testnet certificates are free, by invitation. The certificate is the entry ticket: without one, a node can't peer or produce blocks — which makes Sybil attacks costly and lets proven bad actors be revoked.
 
-**Egalitarian mining.** 7fchain seats up to **70,000 active miners** around the world, with rules built so each has a real shot at a block. Proof of work runs on RandomX — consumer CPUs, not ASICs or data centers — a cooldown makes a certificate stand aside after it mines so rewards spread across the community, and a lifetime cap per certificate keeps any one seat from dominating. An old laptop is a meaningful vote.
+**Egalitarian mining.** 7fchain's rules are built so every miner has a real shot at a block. Proof of work runs on RandomX — consumer CPUs, not ASICs or data centers — a cooldown makes a certificate stand aside after it mines so rewards spread across the community, and a lifetime cap per certificate keeps any one seat from dominating. An old laptop is a meaningful vote.
 
 **Layer 2 from day one.** 7fchain skips Bitcoin's scaling wars: Layer 1 is a settlement layer with 4 MB blocks; Layer 2 chains carry the volume, the smart contracts, and the consumer apps. Seven Fortunas runs Layer 2 chains for its customers and lets partners run their own on the 7F L2 Lattice. Seven Fortunas already ships **mobile apps (Android and iPhone)** that talk to any L2 and adapt easily to different L2 use cases.
 
