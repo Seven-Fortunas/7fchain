@@ -94,11 +94,13 @@ sf-node obtain --count 1
 
 `--count` is how many certificates to get, at 50 blocks each: `--count 5` gets five. Each one uses one certificate from your API key's allowance, and your node's first `obtain` uses one more, for its session certificate. Ask only for what you'll use. You can run this while your node is running: new certificates land in `miner-0/` beside the others, and the node picks them up when it needs the next one — no restart.
 
+**If your API key runs out.** Each API key can get a limited number of certificates. When yours has none left, `sf-node obtain` answers `HTTP 429 … quota {used}/{max}`. Ask the person who invited you for a new API key. When it arrives, load it as in [step 2](#2-load-your-api-key) and run `sf-node obtain --count 1` again. Your node, wallet and payout address stay the same.
+
 ## Trouble?
 
 - **`pass --key <api-key> or set SF_OBTAIN_KEY`** — the key isn't loaded in this terminal. Repeat step 2 in the same terminal you run step 3 from.
 - **"HTTP 401 … unknown API key"** — the key was mistyped. Repeat step 2 and paste it again.
-- **"quota"** — your key has used its certificate allowance. Ask the person who invited you.
+- **"quota"** — your key has used its certificate allowance. Ask the person who invited you for a new key; see [When your certificates run out](#when-your-certificates-run-out).
 - **"no miner identity … Import one first"** — your miner identity isn't imported yet: run `sf-node import airgap-out/miner-0/transport.json` from your node home.
 - **"Failed to decrypt"** — wrong boot password. It's the one you set during `sf-node import`.
 - **"refusing to install: … a different certificate for the same key"** — the registrar returned a certificate that conflicts with one your node already holds. Nothing was installed. Report it, with the full message, through the feedback form in [Become a miner](become-a-miner.md).

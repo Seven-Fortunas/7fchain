@@ -127,7 +127,7 @@ The key was mistyped. Load it again and paste it carefully.
 <details>
 <summary><code>HTTP 429 … quota {used}/{max}</code></summary>
 
-Your key has used its certificate allowance, or you asked for more certificates than it has left. Try a smaller `--count`, or ask the person who invited you for more. Your node's first `obtain` also uses one certificate, for its session certificate.
+Your key has used its certificate allowance, or you asked for more certificates than it has left. Try a smaller `--count`, or ask the person who invited you for a new key: see [When your certificates run out](get-a-testnet-certificate.md#when-your-certificates-run-out). Your node's first `obtain` also uses one certificate, for its session certificate.
 
 </details>
 
